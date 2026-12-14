@@ -49,6 +49,110 @@ The Atlas was built as a Claude artifact. Inside Claude, it uses platform featur
 
 Hosted anywhere else, it still works fully as a single-person tool. Sketches are then saved in the browser's local storage, and the team-only features stay hidden.
 
-## Data notes
+## Notes
 
-Partner entries carry a status (`v` verified, `s` suggested, `c` to check) and a public source link where one was found. Entries marked "to check" have not been confirmed yet.
+### 5D Activation Week
+
+**1 free "Container Event" / Mixer (3–5 hours)**
+
+- People get merch, a book and food, and network
+- Onboarded to 5D.app with a Speed-Matching Session (handshake activation)
+- Free food and drink
+
+**1 paid Tester Workshop (10–15 hours, 1 day)**
+
+- Paid workshops
+- Credits
+- Paid membership to 5D
+
+**1 Demo Day (10–15 hours, 1 day)**
+
+- Presentations
+- Awards
+- Mixer and live performances
+
+### Activation cities
+
+**Mexico**
+
+- Mexico City
+- Monterrey
+- Guadalajara
+- Querétaro
+- Puebla
+- Mérida
+- Cancún / Playa del Carmen / Tulum
+- Tijuana
+- León
+- Puerto Vallarta / San Miguel de Allende
+
+**Brazil**
+
+- São Paulo
+- Rio de Janeiro
+- Curitiba
+- Belo Horizonte
+- Porto Alegre
+- Florianópolis
+- Brasília
+- Campinas
+- Recife
+- Joinville
+
+### Brazil partners
+
+**Communities**
+
+- [Amigux](https://amigux.com.br/)
+- Zero Onze Startups: [site](https://zeroonzestartups.com.br/), [Instagram](https://www.instagram.com/zeroonze.startups)
+- HumaSynk: [site](http://humasynk.com/), [LinkedIn](https://www.linkedin.com/company/humasynk/)
+- [Leitura.dev](https://www.instagram.com/leitura.dev)
+- [Wo Hackers](https://www.instagram.com/wo.hackers)
+- [Hack Brasil](https://hackbrasil.com/)
+- [Tech In Rio](https://techinrio.com.br)
+- [PHPeste](https://phpmaranhao.com.br/phpeste/)
+- [MaraValley](https://www.maravalley.rio/)
+- 99jobs + Por Exemplo + TotalPass
+
+**Creators**
+
+- João Rivoli: [Instagram](https://www.instagram.com/joaorivolii)
+- [Filipe Lauar](https://www.linkedin.com/in/filipe-lauar/)
+- [João Henrique Benedet](https://www.linkedin.com/in/joaohenriquebenedet/)
+- [Jackeline Nascimento](https://www.linkedin.com/in/jackelinenascimento/)
+- [Joana Raquel de Castro Almeida](https://www.linkedin.com/in/joana-raquel-de-castro-almeida/)
+- [Monica H. (HostGator)](https://www.linkedin.com/in/monicamhillman/)
+- [Yuki Tanaka](https://www.linkedin.com/in/yt-yukitanaka/)
+- [Fernanda Souza](https://www.instagram.com/leitoraincomum)
+- [Erica de Paulo](https://www.linkedin.com/in/erica-de-paulo-22165116a/)
+- [Carolina Souza](https://www.linkedin.com/in/adv-carolina-souza/)
+
+**Spaces**
+
+- [AWS Builder Loft São Paulo](https://maps.app.goo.gl/fs2nULRnKz684Qa59)
+- [Café em Código](https://www.instagram.com/Cafeemcodigo)
+- Anhembi Morumbi University
+- Cubo Itaú
+- [Oracle do Brasil Sistemas](https://maps.app.goo.gl/aqfA6u5VrJDDUvVn9): Rua Dr. José Áureo Bustamante, 455, Chácara Santo Antônio (Zona Sul), São Paulo - SP, 04710-090
+- [Claude Haus Brazil](https://maps.app.goo.gl/L7nxyqiYopYqmvfB7) (São Paulo)
+- [R. Abílio Soares](https://maps.app.goo.gl/TJRLuFi4iywjmc347) (São Paulo)
+- [MaraValley HQ](https://maps.app.goo.gl/C1wGS6uvHoV6hpqGA) (Rio de Janeiro)
+- [University Vila Velha](https://maps.app.goo.gl/4jUuJohiL3j666UP8) (Vila Velha)
+- [Founder Haus](https://maps.app.goo.gl/pxqBR2GhmPAJ3kA88) (Florianópolis)
+- [HUB Goiás, Center of Excellence in Innovative Entrepreneurship](https://maps.app.goo.gl/EsuTuuaT27Tp1Put9) (Goiânia)
+- [CEUMA](https://maps.app.goo.gl/aSHTNWvvDMF87o1DA) (São Luís)
+
+### Argentina (Buenos Aires)
+
+- [Taco Factory](https://maps.app.goo.gl/7wPdAfGWrVUJsG8t7) (Mexican food)
+- [Usina Coworking](https://maps.app.goo.gl/4RYvsXkogmSaEVQKA)
+- [Crecimiento](https://crecimiento.framer.ai/)
+
+### Colombia (Bogotá)
+
+- [Colombia Tech Week](https://colombiatechweek.co/)
+- [Capital Live Concerts](https://maps.app.goo.gl/X7asjFxA3mD9Ee1s7)
+
+### About the data
+
+Partner entries in `data.js` carry a status (`v` verified, `s` suggested, `c` to check) and a public source link where one was found. Entries marked "to check" have not been confirmed yet.
